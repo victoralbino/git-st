@@ -1,0 +1,2 @@
+# Módulo de Notificações por Email
+- Templates de email
