@@ -1,0 +1,3 @@
+
+## Funcionalidades
+- Pagamento via PIX
