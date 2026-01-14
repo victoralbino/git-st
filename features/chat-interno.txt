@@ -1,2 +1,3 @@
 # Módulo de Chat Interno
 - Mensagens em tempo real
+- Integração com WebSocket
