@@ -1,0 +1,2 @@
+# Módulo de Relatório de Vendas
+- Dashboard com gráficos
